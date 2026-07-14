@@ -1,0 +1,6 @@
+@ArtCraftAPI_HostAddress = http://localhost:5289
+
+GET {{ArtCraftAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
